@@ -1,0 +1,13 @@
+Recursos de terceros incluidos en ChessFri (uso personal, no comercial)
+
+- Tableros con textura (assets/board): proyecto Lichess (lila), AGPLv3+.
+- Piezas (assets/piece), proyecto Lichess:
+  cburnett, merida: GPLv2+ | chessnut: Apache 2.0 | fantasy, celtic: MIT
+  california, maestro, staunty, cardinal, fresca, tatiana, gioco, icpieces: CC BY-NC-SA 4.0
+  alpha, companion, leipzig: freeware / uso personal no comercial
+  kosal, governor: segun indica el repositorio de Lichess (lila/COPYING.md)
+- Ilustraciones de animales e iconos (assets/img): Microsoft Fluent Emoji, MIT (LICENSE-fluent-emoji.txt).
+- Fuente Nunito (assets/font): SIL Open Font License (LICENSE-nunito.txt).
+- Motor: Stockfish 18 (stockfish.js), GPLv3.
+- Tablero interactivo: chessground (Lichess), GPLv3. Reglas: chess.js, BSD-2.
+- Problemas: base de datos abierta de Lichess, CC0. Aperturas: lichess-org/chess-openings, CC0.

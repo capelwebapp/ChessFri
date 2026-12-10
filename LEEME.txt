@@ -1,0 +1,54 @@
+CHESSFRI - Academia de ajedrez local
+===================================
+
+COMO ARRANCARLO EN EL MAC
+1. Descomprime la carpeta donde quieras (por ejemplo en Documentos).
+2. Doble clic en "Abrir ChessFri.command".
+   - La primera vez macOS puede bloquearlo por venir de internet:
+     clic derecho > Abrir > Abrir. (Solo hace falta una vez.)
+   - Se abre una ventana de Terminal (dejala abierta) y el navegador
+     en http://localhost:8642
+3. Para apagarlo, cierra la ventana de Terminal.
+
+Alternativa manual (Terminal):
+   cd ruta/a/la/carpeta/ajedrez
+   python3 -m http.server 8642 --bind 127.0.0.1
+   y abre http://localhost:8642
+
+Por que hace falta el servidor local: el navegador no permite cargar el
+motor (WebAssembly en un Web Worker) abriendo index.html con doble clic.
+El servidor solo escucha en 127.0.0.1, asi que nadie de tu red puede verlo.
+
+IMPORTANTE: tu progreso (puntuacion, partidas, lecciones) se guarda en el
+navegador asociado a http://localhost:8642. Usa siempre el mismo navegador y
+el mismo puerto. Desde Inicio puedes exportar/importar el progreso.
+
+EN EL MOVIL
+La carpeta se puede publicar gratis en GitHub Pages (ver README.md). Despues se
+abre el enlace en el movil y se instala con "Anadir a pantalla de inicio".
+Funciona sin conexion una vez abierta.
+
+QUE INCLUYE
+- Jugar contra 13 animales (250 a maximo), un ELO a tu eleccion o contra un amigo
+  en el mismo ordenador. Los animales hablan, comentan sus jugadas y reaccionan
+  (piensan, se alegran, se sorprenden, se ponen tristes...).
+- Reloj opcional (10, 5, 3 min o 3+2), deshacer, rehacer y moverte por la partida.
+- Modo entrenador: te avisa antes de hacer un blunder.
+- Tu ELO contra bots (solo cuentan las partidas sin pistas ni deshacer).
+- Revision completa de partidas: Genial !!, Mejor, Imprecision ?!, Error ?,
+  Blunder ?? y precision.
+- Mis errores: tus errores de cada partida se guardan como problemas para repasar.
+- Estadisticas y 28 logros.
+- Problemas: unos 6.200 problemas reales (clasificado, por tema, contrarreloj y
+  problema del dia).
+- Aprender: Fundamentos, 108 aperturas con practica guiada, Medio juego y Finales.
+- Apariencia: 22 tableros, 18 juegos de piezas, 5 temas de color y Modo Afri.
+
+CREDITOS Y LICENCIAS
+- Motor: Stockfish 18 (stockfish.js) - GPLv3 (engine/LICENSE-stockfish.txt)
+- Tablero: chessground (Lichess) - GPLv3 (lib/LICENSE-chessground.txt)
+- Reglas: chess.js - BSD-2 (lib/LICENSE-chessjs.txt)
+- Problemas: base de datos abierta de Lichess (CC0), subconjunto filtrado.
+- Aperturas: lichess-org/chess-openings (CC0).
+- Tableros, piezas, ilustraciones y fuente: ver assets/LICENCIAS.txt.
+- Lecciones, cursos, textos de aperturas, bots, diseno y clasificacion: propios.
